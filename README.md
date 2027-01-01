@@ -4,7 +4,7 @@ A Home Assistant Lovelace card showing my home server rack as a rendered
 scene, with live status callouts for each device in the rack:
 
 - **Switch** — online state, client count, PoE used
-- **Router** — internet up/down, latency, download/upload throughput
+- **Router** — internet up/down, latency, uptime, download/upload throughput
 - **Proxmox** — online state, uptime, CPU, RAM, disk, temperature
 - **TrueNAS** — online state, uptime, CPU, RAM, disk, temperature
 
@@ -31,7 +31,7 @@ Open API router/switch devices; everything can be changed afterwards.
 | Device | Entities |
 |---|---|
 | Switch | status, clients, PoE used, PoE budget, CPU/RAM (optional), per-port PoE sensors (port LEDs glow while supplying power) |
-| Router | internet status, latency, download, upload, CPU/RAM (optional) |
+| Router | internet status, latency, uptime, download, upload, CPU/RAM (optional) |
 | Proxmox / TrueNAS | status, uptime, CPU, RAM, disk, temperature |
 
 ## Licence
