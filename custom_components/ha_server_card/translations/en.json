@@ -1,0 +1,11 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HA Server Card",
+        "description": "Adds the Home Rack Lovelace card. Configure entities on the card itself after adding it to a dashboard."
+      }
+    },
+    "abort": { "single_instance_allowed": "Only a single instance is allowed." }
+  }
+}
