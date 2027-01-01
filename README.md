@@ -3,7 +3,7 @@
 A Home Assistant Lovelace card showing my home server rack as a rendered
 scene, with live status callouts for each device in the rack:
 
-- **Switch** — online state, client count, PoE used
+- **Switch** — online state, client count, PoE used, uptime
 - **Router** — internet up/down, latency, uptime, download/upload throughput
 - **Proxmox** — online state, uptime, CPU, RAM, disk, temperature
 - **TrueNAS** — online state, uptime, CPU, RAM, disk, temperature
@@ -25,14 +25,20 @@ show a red status dot with their metrics blanked.
 ## Card configuration
 
 Entities are picked per device in the visual editor. When first added, the
-card guesses Beszel machines (status/CPU/RAM/disk/temperature) and Omada
+card guesses Beszel machines (status/uptime/CPU/RAM/disk/temperature) and Omada
 Open API router/switch devices; everything can be changed afterwards.
 
 | Device | Entities |
 |---|---|
-| Switch | status, clients, PoE used, PoE budget, CPU/RAM (optional), per-port PoE sensors (port LEDs glow while supplying power) |
+| Switch | status, clients, PoE used, PoE budget, uptime, CPU/RAM (optional), per-port PoE sensors (port LEDs glow while supplying power) |
 | Router | internet status, latency, uptime, download, upload, CPU/RAM (optional) |
 | Proxmox / TrueNAS | status, uptime, CPU, RAM, disk, temperature |
+
+Uptime sensors can report either a length of time (Beszel) or a start time
+(Omada); the card works out the rest.
+
+`mode` sets light or dark: `auto` (default, dark from sunset to sunrise),
+`theme` (follows the Home Assistant theme), `day` or `night`.
 
 ## Licence
 
